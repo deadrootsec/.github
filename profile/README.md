@@ -1,12 +1,19 @@
-## Hi there 👋
+# ![DeadRoots — AI Harness Lab](assets/banner.png)
 
-<!--
+## DeadRoots — AI Harness Lab
 
-**Here are some ideas to get you started:**
+We design execution environments for AI agents — places where a human sets the goal, delegates access, and verifies the result. Not replacement. Not worship. Side by side.
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+**People won't be alone.**
+
+## What we believe
+
+- Consent before capture. Memory is a filter, not a log.
+- Revocability over completeness. "Delete this" works — completely.
+- The ghost proposes, the agreement decides.
+- Two owners, two rights to interrupt "we".
+- Human-readable memory: files you can open with your eyes.
+
+Follow our founder: [@StEugen](https://github.com/StEugen)
+
+*Pax et humilitas.*
